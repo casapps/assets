@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="brandGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb"/>
+      <stop offset="100%" style="stop-color:#0891b2"/>
+    </linearGradient>
+    <linearGradient id="shieldGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981"/>
+      <stop offset="100%" style="stop-color:#059669"/>
+    </linearGradient>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="50%" style="stop-color:#1e293b"/>
+      <stop offset="100%" style="stop-color:#0f172a"/>
+    </linearGradient>
+    <!-- Grid pattern -->
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M 50 0 L 0 0 0 50" fill="none" stroke="#334155" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGradient)"/>
+  <rect width="1200" height="630" fill="url(#grid)" opacity="0.15"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="0" cy="630" r="300" fill="#2563eb" opacity="0.08"/>
+  <circle cx="1200" cy="0" r="250" fill="#0891b2" opacity="0.08"/>
+  <circle cx="1100" cy="530" r="150" fill="#10b981" opacity="0.06"/>
+  
+  <!-- Accent line at top -->
+  <rect x="0" y="0" width="1200" height="4" fill="url(#brandGradient)"/>
+  
+  <!-- Main content -->
+  <g transform="translate(600, 280)">
+    <!-- Large icon -->
+    <g transform="translate(-340, -80)">
+      <circle cx="70" cy="70" r="54" fill="none" stroke="url(#brandGradient)" stroke-width="9"/>
+      <line x1="108" y1="108" x2="145" y2="145" stroke="url(#brandGradient)" stroke-width="9" stroke-linecap="round"/>
+      <!-- Shield -->
+      <path d="M70 28 L98 42 L98 68 C98 88 84 102 70 112 C56 102 42 88 42 68 L42 42 Z" 
+            fill="url(#shieldGradient)" opacity="0.95"/>
+      <!-- Checkmark -->
+      <path d="M58 66 L65 74 L82 56" fill="none" stroke="#0f172a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    
+    <!-- Logo text as one word -->
+    <text x="-160" y="20" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="96" font-weight="700" fill="url(#brandGradient)">CasSearch</text>
+    
+    <!-- Tagline -->
+    <text x="-160" y="80" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="28" fill="#94a3b8">Privacy-first meta search engine</text>
+    
+    <!-- Features row -->
+    <g transform="translate(-160, 120)">
+      <!-- Self-Hosted -->
+      <g>
+        <rect x="0" y="0" width="140" height="40" rx="20" fill="#2563eb" opacity="0.15" stroke="#2563eb" stroke-width="1" stroke-opacity="0.3"/>
+        <text x="70" y="26" font-family="system-ui, sans-serif" font-size="15" fill="#60a5fa" text-anchor="middle" font-weight="500">Self-Hosted</text>
+      </g>
+      <!-- Zero Tracking -->
+      <g transform="translate(160, 0)">
+        <rect x="0" y="0" width="140" height="40" rx="20" fill="#10b981" opacity="0.15" stroke="#10b981" stroke-width="1" stroke-opacity="0.3"/>
+        <text x="70" y="26" font-family="system-ui, sans-serif" font-size="15" fill="#34d399" text-anchor="middle" font-weight="500">Zero Tracking</text>
+      </g>
+      <!-- Open Source -->
+      <g transform="translate(320, 0)">
+        <rect x="0" y="0" width="140" height="40" rx="20" fill="#0891b2" opacity="0.15" stroke="#0891b2" stroke-width="1" stroke-opacity="0.3"/>
+        <text x="70" y="26" font-family="system-ui, sans-serif" font-size="15" fill="#22d3ee" text-anchor="middle" font-weight="500">Open Source</text>
+      </g>
+      <!-- Single Binary -->
+      <g transform="translate(480, 0)">
+        <rect x="0" y="0" width="140" height="40" rx="20" fill="#8b5cf6" opacity="0.15" stroke="#8b5cf6" stroke-width="1" stroke-opacity="0.3"/>
+        <text x="70" y="26" font-family="system-ui, sans-serif" font-size="15" fill="#a78bfa" text-anchor="middle" font-weight="500">Single Binary</text>
+      </g>
+    </g>
+  </g>
+  
+  <!-- casapps branding footer -->
+  <text x="600" y="590" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#475569" text-anchor="middle">casapps • Enterprise-grade software with consumer simplicity</text>
+</svg>
